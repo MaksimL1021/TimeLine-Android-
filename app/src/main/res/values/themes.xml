@@ -1,0 +1,11 @@
+<resources>
+    <!--
+      Window/launch theme only. All in-app theming is handled by Compose Material3.
+      Based on a platform theme so no Material Components XML dependency is needed.
+    -->
+    <style name="Theme.PixelPlanner" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/pixel_cream</item>
+    </style>
+</resources>
